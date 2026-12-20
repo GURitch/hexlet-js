@@ -1,0 +1,23 @@
+{
+  "name": "hexlet-js",
+  "version": "1.0.0",
+  "description": "test project",
+  "keywords": [
+    "hexlet-js"
+  ],
+  "homepage": "https://github.com/GURitch/hexlet-js#readme",
+  "bugs": {
+    "url": "https://github.com/GURitch/hexlet-js/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GURitch/hexlet-js.git"
+  },
+  "license": "ISC",
+  "author": "arthur gurenko",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
