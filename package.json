@@ -9,12 +9,12 @@
   "bugs": {
     "url": "https://github.com/GURitch/hexlet-js/issues"
   },
+  "license": "ISC",
+  "author": "arthur gurenko",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/GURitch/hexlet-js.git"
   },
-  "license": "ISC",
-  "author": "arthur gurenko",
   "type": "module",
   "main": "index.js",
   "scripts": {
@@ -22,5 +22,8 @@
   },
   "dependencies": {
     "lodash": "^4.18.1"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.83.0"
   }
 }
