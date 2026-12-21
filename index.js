@@ -1,3 +1,3 @@
-import _ from "lodash";
+import getLastElement from "./src/index.js";
 console.log("Hello, Hexlet!");
-console.log(_.last(["one", "two"]));
+console.log(getLastElement());
